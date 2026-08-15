@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Image, Menu, X, Download, ShieldCheck, Sparkles } from 'lucide-react';
+import { Image, Menu, X, Download, Sparkles } from 'lucide-react';
 
 export const Navbar: React.FC = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);

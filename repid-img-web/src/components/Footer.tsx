@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Image, Mail, ShieldCheck, FileText, ArrowUpRight, Heart } from 'lucide-react';
+import { Image, Mail, ShieldCheck, ArrowUpRight } from 'lucide-react';
 
 export const Footer: React.FC = () => {
   return (

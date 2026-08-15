@@ -1,5 +1,5 @@
 import React, { useState, useId } from 'react';
-import { Sliders, Sparkles, Image as ImageIcon, Download, CheckCircle2, Zap, Shield, ArrowRight } from 'lucide-react';
+import { Sliders, Sparkles, Image as ImageIcon, CheckCircle2, ArrowRight } from 'lucide-react';
 
 export const InteractiveCompressorDemo: React.FC = () => {
   const [quality, setQuality] = useState<number>(65);

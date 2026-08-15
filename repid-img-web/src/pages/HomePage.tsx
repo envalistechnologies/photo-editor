@@ -9,11 +9,9 @@ import {
   EyeOff, 
   Sparkles, 
   CheckCircle, 
-  ChevronDown, 
-  Smartphone, 
+  ChevronDown,
   Lock, 
-  RefreshCw, 
-  ArrowRight,
+  RefreshCw,
   Maximize2
 } from 'lucide-react';
 import { InteractiveCompressorDemo } from '../components/InteractiveCompressorDemo';
@@ -97,7 +95,7 @@ export const HomePage: React.FC = () => {
       {/* 1. HERO SECTION */}
       <section className="relative pt-12 pb-24 lg:pt-20 lg:pb-32 overflow-hidden">
         {/* Background Gradients */}
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[500px] bg-gradient-to-b from-blue-600/15 via-indigo-600/10 to-transparent blur-3xl pointer-events-none" />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-125 bg-linear-to-b from-blue-600/15 via-indigo-600/10 to-transparent blur-3xl pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center max-w-4xl mx-auto space-y-6">
@@ -123,7 +121,7 @@ export const HomePage: React.FC = () => {
             <div id="download" className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
               <a
                 href="#download"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl font-outfit text-base font-bold text-white bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 hover:from-blue-500 hover:to-purple-500 shadow-2xl shadow-blue-600/40 hover:shadow-blue-600/60 transition-all duration-300 active:scale-95"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl font-outfit text-base font-bold text-white bg-linear-to-r from-blue-600 via-indigo-600 to-purple-600 hover:from-blue-500 hover:to-purple-500 shadow-2xl shadow-blue-600/40 hover:shadow-blue-600/60 transition-all duration-300 active:scale-95"
               >
                 <Download className="w-5 h-5" />
                 Download Android App
@@ -237,9 +235,9 @@ export const HomePage: React.FC = () => {
       </section>
 
       {/* 4. PRIVACY SPOTLIGHT CARD */}
-      <section className="py-20 bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
+      <section className="py-20 bg-linear-to-b from-slate-950 via-slate-900 to-slate-950">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="glass-card rounded-3xl p-8 sm:p-12 border border-blue-500/30 bg-gradient-to-br from-slate-900/90 to-blue-950/40 relative overflow-hidden">
+          <div className="glass-card rounded-3xl p-8 sm:p-12 border border-blue-500/30 bg-linear-to-br from-slate-900/90 to-blue-950/40 relative overflow-hidden">
             
             <div className="relative z-10 space-y-6">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-semibold uppercase tracking-wider">
@@ -321,7 +319,7 @@ export const HomePage: React.FC = () => {
       </section>
 
       {/* 6. FINAL DOWNLOAD CALL TO ACTION */}
-      <section className="py-20 bg-gradient-to-t from-slate-950 via-slate-900 to-slate-950 border-t border-slate-900">
+      <section className="py-20 bg-linear-to-t from-slate-950 via-slate-900 to-slate-950 border-t border-slate-900">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
           <h2 className="font-outfit text-3xl sm:text-5xl font-extrabold text-white">
             Ready To Shrink & Edit Your Photos?
@@ -332,7 +330,7 @@ export const HomePage: React.FC = () => {
           <div className="pt-4">
             <a
               href="#download"
-              className="inline-flex items-center gap-3 px-9 py-4 rounded-2xl font-outfit text-base font-bold text-white bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 shadow-2xl shadow-blue-600/40 hover:shadow-blue-600/60 transition-all duration-300"
+              className="inline-flex items-center gap-3 px-9 py-4 rounded-2xl font-outfit text-base font-bold text-white bg-linear-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 shadow-2xl shadow-blue-600/40 hover:shadow-blue-600/60 transition-all duration-300"
             >
               <Download className="w-5 h-5" />
               Download Android Application
